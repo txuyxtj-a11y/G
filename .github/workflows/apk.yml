@@ -6,8 +6,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-lates    
-   
-steps:
+   steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
         with:
